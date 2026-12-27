@@ -1,0 +1,1394 @@
+*version 9.2 14806485
+u 2191
+V? 32
+R? 29
+C? 20
+U? 12
+? 20
+Q? 31
+L? 16
+D? 31
+M? 7
+@libraries
+@analysis
+.TRAN 1 0 0 0
++0 1000u
++1 0.6s
++2 0.5s
++3 1000u
+@targets
+@attributes
+@translators
+a 0 u 13 0 0 0 hln 100 PCBOARDS=PCB
+a 0 u 13 0 0 0 hln 100 PSPICE=PSPICE
+a 0 u 13 0 0 0 hln 100 XILINX=XILINX
+@setup
+unconnectedPins 0
+connectViaLabel 0
+connectViaLocalLabels 0
+NoStim4ExtIFPortsWarnings 1
+AutoGenStim4ExtIFPorts 1
+@index
+pageloc 1 0 27986 
+@status
+n 0 126:08:21:22:25:31;1790007931 e 
+s 2832 126:08:26:10:58:21;1790398701 e 
+c 126:08:21:22:25:28;1790007928
+*page 1 0 1520 970 iB
+@ports
+port 136 GND_ANALOG 360 280 h
+port 137 GND_ANALOG 360 140 u
+port 138 GND_ANALOG 230 220 h
+port 205 GND_ANALOG 180 460 h
+port 207 BUBBLE 180 420 h
+a 1 x 3 0 0 0 hcn 100 LABEL=V_TRI
+port 209 BUBBLE 420 460 u
+a 1 x 3 0 0 0 hcn 100 LABEL=V_TRI
+port 148 GND_ANALOG 470 510 h
+port 149 GND_ANALOG 370 370 u
+port 265 BUBBLE 690 460 u
+a 1 x 3 0 0 0 hcn 100 LABEL=V_TRI
+port 267 GND_ANALOG 740 510 h
+port 270 GND_ANALOG 640 370 u
+port 133 GND_ANALOG 910 280 h
+port 134 GND_ANALOG 910 140 u
+port 135 GND_ANALOG 850 280 h
+port 130 GND_ANALOG 630 300 h
+port 131 GND_ANALOG 570 300 h
+port 132 GND_ANALOG 630 160 u
+port 566 BUBBLE 330 440 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMa
+port 567 BUBBLE 510 440 d
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMaBar
+port 818 BUBBLE 970 450 u
+a 1 x 3 0 0 0 hcn 100 LABEL=V_TRI
+port 822 GND_ANALOG 920 360 u
+port 828 GND_ANALOG 1020 500 h
+port 571 BUBBLE 600 440 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMb
+port 568 BUBBLE 780 440 d
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMbBar
+port 823 BUBBLE 880 430 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMc
+port 824 BUBBLE 1060 430 d
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMcBar
+port 1152 GND_ANALOG 370 510 h
+port 1160 GND_ANALOG 470 370 u
+port 1175 GND_ANALOG 640 510 h
+port 1176 GND_ANALOG 920 500 h
+port 1177 GND_ANALOG 1020 360 u
+port 1178 GND_ANALOG 740 370 u
+port 1741 GND_EARTH 260 780 h
+port 1744 BUBBLE 210 630 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMa
+port 1739 BUBBLE 220 720 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMaBar
+port 1745 BUBBLE 390 630 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMb
+port 1738 BUBBLE 390 720 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMbBar
+port 1746 BUBBLE 540 630 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMc
+port 1740 BUBBLE 540 710 v
+a 1 x 3 0 0 0 hcn 100 LABEL=PWMcBar
+port 1931 GND_ANALOG 830 830 h
+@parts
+part 118 r 170 210 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R5
+a 0 ap 9 0 15 0 hln 100 REFDES=R5
+part 119 r 260 220 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R6
+a 0 ap 9 0 15 0 hln 100 REFDES=R6
+part 120 VDC 360 140 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V5
+a 1 ap 9 0 24 7 hcn 100 REFDES=V5
+part 121 VDC 360 240 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V6
+a 1 ap 9 0 24 7 hcn 100 REFDES=V6
+part 200 r 200 420 d
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R11
+a 0 ap 9 0 15 0 hln 100 REFDES=R11
+part 146 VDC 470 470 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V8
+a 1 ap 9 0 24 7 hcn 100 REFDES=V8
+a 1 u 13 0 -11 18 hcn 100 DC=15
+part 145 VDC 370 410 u
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V7
+a 1 ap 9 0 24 7 hcn 100 REFDES=V7
+a 1 u 13 0 -11 18 hcn 100 DC=15
+part 261 VDC 740 470 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V10
+a 1 ap 9 0 24 7 hcn 100 REFDES=V10
+part 263 VDC 640 410 u
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V11
+a 1 ap 9 0 24 7 hcn 100 REFDES=V11
+part 112 VDC 910 240 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V3
+a 1 ap 9 0 24 7 hcn 100 REFDES=V3
+part 113 VDC 910 140 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V4
+a 1 ap 9 0 24 7 hcn 100 REFDES=V4
+part 114 r 890 100 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R3
+a 0 ap 9 0 15 0 hln 100 REFDES=R3
+part 115 r 850 230 d
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 u 13 0 41 7 hln 100 VALUE=183.7763k
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R4
+a 0 ap 9 0 15 0 hln 100 REFDES=R4
+part 117 uA741 870 230 U
+a 0 sp 11 0 0 70 hcn 100 PART=uA741
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U2
+a 0 ap 9 0 14 0 hln 100 REFDES=U2
+part 129 r 810 190 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R10
+a 0 ap 9 0 15 0 hln 100 REFDES=R10
+part 106 VDC 630 260 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V1
+a 1 ap 9 0 24 7 hcn 100 REFDES=V1
+part 107 VDC 630 160 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V2
+a 1 ap 9 0 24 7 hcn 100 REFDES=V2
+part 111 r 530 210 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R2
+a 0 ap 9 0 15 0 hln 100 REFDES=R2
+part 124 r 530 250 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 u 13 0 15 25 hln 100 VALUE=551.3289k
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R7
+a 0 ap 9 0 15 0 hln 100 REFDES=R7
+part 108 r 610 120 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R1
+a 0 ap 9 0 15 0 hln 100 REFDES=R1
+part 110 uA741 590 250 U
+a 0 sp 11 0 0 70 hcn 100 PART=uA741
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U1
+a 0 ap 9 0 14 0 hln 100 REFDES=U1
+part 126 r 260 160 h
+a 0 u 13 0 27 7 hln 100 VALUE=2k
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R8
+a 0 ap 9 0 -7 6 hln 100 REFDES=R8
+part 127 r 180 160 h
+a 0 sp 0 0 0 10 hlb 100 PART=r
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R9
+a 0 ap 9 0 15 0 hln 100 REFDES=R9
+part 125 uA741 320 230 U
+a 0 sp 11 0 0 70 hcn 100 PART=uA741
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U3
+a 0 ap 9 0 14 0 hln 100 REFDES=U3
+part 815 VDC 920 400 u
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V17
+a 1 ap 9 0 24 7 hcn 100 REFDES=V17
+part 814 VDC 1020 460 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 1 u 13 0 -11 18 hcn 100 DC=15
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V16
+a 1 ap 9 0 24 7 hcn 100 REFDES=V16
+part 144 uA741 410 420 H
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U5
+a 0 ap 9 0 14 0 hln 100 REFDES=U5
+a 0 sp 11 0 24 76 hcn 100 PART=uA741
+part 1151 VDC 370 510 u
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V19
+a 1 ap 9 0 24 7 hcn 100 REFDES=V19
+a 1 u 13 0 33 26 hcn 100 DC=0.184
+part 143 uA741 430 460 U
+a 0 sp 11 0 0 70 hcn 100 PART=uA741
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U4
+a 0 ap 9 0 14 0 hln 100 REFDES=U4
+part 816 uA741 980 450 U
+a 0 sp 11 0 0 70 hcn 100 PART=uA741
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U10
+a 0 ap 9 0 14 0 hln 100 REFDES=U10
+part 817 uA741 960 410 H
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 sp 11 0 24 76 hcn 100 PART=uA741
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U11
+a 0 ap 9 0 14 0 hln 100 REFDES=U11
+part 264 uA741 680 420 H
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 sp 11 0 24 76 hcn 100 PART=uA741
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U7
+a 0 ap 9 0 14 0 hln 100 REFDES=U7
+part 262 uA741 700 460 U
+a 0 sp 11 0 0 70 hcn 100 PART=uA741
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DIP8
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=U6
+a 0 ap 9 0 14 0 hln 100 REFDES=U6
+part 1161 VDC 640 510 u
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V21
+a 1 ap 9 0 24 7 hcn 100 REFDES=V21
+a 1 u 13 0 -11 18 hcn 100 DC=0.184
+part 1179 VDC 740 370 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V24
+a 1 ap 9 0 24 7 hcn 100 REFDES=V24
+a 1 u 13 0 -11 18 hcn 100 DC=0.184
+part 1162 VDC 1020 360 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V22
+a 1 ap 9 0 24 7 hcn 100 REFDES=V22
+a 1 u 13 0 -11 18 hcn 100 DC=0.184
+part 1163 VDC 920 500 u
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V23
+a 1 ap 9 0 24 7 hcn 100 REFDES=V23
+a 1 u 13 0 -11 18 hcn 100 DC=0.184
+part 1159 VDC 470 370 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V20
+a 1 ap 9 0 24 7 hcn 100 REFDES=V20
+a 1 u 13 0 -11 18 hcn 100 DC=0.184
+part 122 C 160 160 h
+a 0 sp 0 0 0 10 hlb 100 PART=C
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=CK05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 u 13 0 -7 33 hln 100 VALUE=3.1831u
+a 0 u 0 0 0 0 hln 100 IC=1
+a 0 a 0:13 0 0 0 hln 100 PKGREF=C2
+a 0 ap 9 0 15 0 hln 100 REFDES=C2
+part 123 C 170 240 h
+a 0 sp 0 0 0 10 hlb 100 PART=C
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=CK05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 u 13 0 15 25 hln 100 VALUE=3.1831u
+a 0 u 0 0 0 0 hln 100 IC=1
+a 0 a 0:13 0 0 0 hln 100 PKGREF=C3
+a 0 ap 9 0 23 6 hln 100 REFDES=C3
+part 109 C 570 270 d
+a 0 sp 0 0 0 10 hlb 100 PART=C
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=CK05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 u 0 0 0 0 hln 100 IC=0
+a 0 u 13 0 17 37 hln 100 VALUE=0.01u
+a 0 a 0:13 0 0 0 hln 100 PKGREF=C1
+a 0 ap 9 0 15 0 hln 100 REFDES=C1
+part 128 C 810 230 h
+a 0 sp 0 0 0 10 hlb 100 PART=C
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=CK05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 u 0 0 0 0 hln 100 IC=0
+a 0 u 13 0 -3 31 hln 100 VALUE=0.01u
+a 0 a 0:13 0 0 0 hln 100 PKGREF=C4
+a 0 ap 9 0 15 0 hln 100 REFDES=C4
+part 199 VPULSE 160 420 h
+a 1 u 0 0 0 0 hcn 100 DC=0
+a 1 u 0 0 0 0 hcn 100 AC=0
+a 1 u 0 0 0 0 hcn 100 V1=-12
+a 1 u 0 0 0 0 hcn 100 V2=12
+a 1 u 0 0 0 0 hcn 100 TD=0
+a 1 u 0 0 0 0 hcn 100 TR=0.5m
+a 1 u 0 0 0 0 hcn 100 TF=0.5m
+a 1 u 0 0 0 0 hcn 100 PW=1n
+a 1 u 0 0 0 0 hcn 100 PER=1m
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V9
+a 1 ap 9 0 20 10 hcn 100 REFDES=V9
+part 1731 D1N3606 310 730 v
+a 0 sp 11 0 15 25 hln 100 PART=D1N3606
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DO-35
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=D28
+a 0 ap 9 0 15 0 hln 100 REFDES=D28
+part 1733 D1N3606 310 650 v
+a 0 sp 11 0 15 25 hln 100 PART=D1N3606
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DO-35
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=D30
+a 0 ap 9 0 15 0 hln 100 REFDES=D30
+part 1919 IRF140 220 720 h
+a 0 sp 11 0 10 40 hcn 100 PART=IRF140
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=TO-204AE
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=M2
+a 0 ap 9 0 5 10 hcn 100 REFDES=M2
+part 1920 IRF140 390 630 h
+a 0 sp 11 0 10 40 hcn 100 PART=IRF140
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=TO-204AE
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=M3
+a 0 ap 9 0 5 10 hcn 100 REFDES=M3
+part 1921 IRF140 390 720 h
+a 0 sp 11 0 10 40 hcn 100 PART=IRF140
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=TO-204AE
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=M4
+a 0 ap 9 0 5 10 hcn 100 REFDES=M4
+part 1922 IRF140 540 630 h
+a 0 sp 11 0 10 40 hcn 100 PART=IRF140
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=TO-204AE
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=M5
+a 0 ap 9 0 5 10 hcn 100 REFDES=M5
+part 1923 IRF140 540 710 h
+a 0 sp 11 0 10 40 hcn 100 PART=IRF140
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=TO-204AE
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=M6
+a 0 ap 9 0 5 10 hcn 100 REFDES=M6
+part 1727 c 810 780 v
+a 0 sp 0 0 0 10 hlb 100 PART=c
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=CK05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 u 13 0 -5 9 hln 100 VALUE=10.132u
+a 0 a 0:13 0 0 0 hln 100 PKGREF=C18
+a 0 ap 9 0 15 0 hln 100 REFDES=C18
+a 0 u 0 0 0 0 hln 100 IC=0
+part 1726 L 740 700 h
+a 0 u 13 0 15 25 hln 100 VALUE=1
+a 0 sp 0 0 0 10 hlb 100 PART=L
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=L2012C
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=L15
+a 0 ap 9 0 15 0 hln 100 REFDES=L15
+a 0 u 0 0 0 0 hln 100 IC=0
+part 1728 c 830 780 v
+a 0 u 13 0 -25 45 hln 100 VALUE=10.132u
+a 0 sp 0 0 0 10 hlb 100 PART=c
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=CK05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=C19
+a 0 u 0 0 0 0 hln 100 IC=0
+a 0 ap 9 0 33 8 hln 100 REFDES=C19
+part 1725 c 860 780 v
+a 0 u 13 0 25 45 hln 100 VALUE=10.132u
+a 0 sp 0 0 0 10 hlb 100 PART=c
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=CK05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=C17
+a 0 u 0 0 0 0 hln 100 IC=0
+a 0 ap 9 0 9 36 hln 100 REFDES=C17
+part 1716 D1N3606 620 640 v
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DO-35
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=D25
+a 0 ap 9 0 15 0 hln 100 REFDES=D25
+a 0 sp 11 0 29 55 hln 100 PART=D1N3606
+part 1717 D1N3606 620 720 v
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DO-35
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=D26
+a 0 ap 9 0 15 0 hln 100 REFDES=D26
+a 0 sp 11 0 -7 55 hln 100 PART=D1N3606
+part 1732 D1N3606 490 640 v
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DO-35
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=D29
+a 0 ap 9 0 15 0 hln 100 REFDES=D29
+a 0 sp 11 0 29 45 hln 100 PART=D1N3606
+part 1719 D1N3606 490 720 v
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=DO-35
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=D27
+a 0 ap 9 0 15 0 hln 100 REFDES=D27
+a 0 sp 11 0 3 -3 hln 100 PART=D1N3606
+part 1734 VDC 90 680 h
+a 0 sp 0 0 22 37 hln 100 PART=VDC
+a 0 a 0:13 0 0 0 hln 100 PKGREF=V30
+a 1 ap 9 0 24 7 hcn 100 REFDES=V30
+a 1 u 13 0 -11 22 hcn 100 DC=20
+part 1721 R 1070 620 h
+a 0 sp 0 0 0 10 hlb 100 PART=R
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R27
+a 0 ap 9 0 15 0 hln 100 REFDES=R27
+part 1720 R 1060 700 h
+a 0 sp 0 0 0 10 hlb 100 PART=R
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R26
+a 0 ap 9 0 15 0 hln 100 REFDES=R26
+a 0 u 13 0 15 25 hln 100 VALUE=1k
+part 1722 R 1060 660 h
+a 0 sp 0 0 0 10 hlb 100 PART=R
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=RC05
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=R28
+a 0 ap 9 0 15 0 hln 100 REFDES=R28
+part 1918 IRF140 210 630 h
+a 0 sp 11 0 10 40 hcn 100 PART=IRF140
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=TO-204AE
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=M1
+a 0 ap 9 0 9 12 hcn 100 REFDES=M1
+part 1723 L 720 620 h
+a 0 u 13 0 15 25 hln 100 VALUE=1
+a 0 sp 0 0 0 10 hlb 100 PART=L
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=L2012C
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=L13
+a 0 ap 9 0 15 0 hln 100 REFDES=L13
+a 0 u 0 0 0 0 hln 100 IC=0
+part 1724 L 730 660 h
+a 0 u 13 0 15 25 hln 100 VALUE=1
+a 0 sp 0 0 0 10 hlb 100 PART=L
+a 0 s 0:13 0 0 0 hln 100 PKGTYPE=L2012C
+a 0 s 0:13 0 0 0 hln 100 GATE=
+a 0 a 0:13 0 0 0 hln 100 PKGREF=L14
+a 0 ap 9 0 15 0 hln 100 REFDES=L14
+a 0 u 0 0 0 0 hln 100 IC=0
+part 1 titleblk 1520 970 h
+a 1 s 13 0 350 10 hcn 100 PAGESIZE=B
+a 1 s 13 0 180 60 hcn 100 PAGETITLE=
+a 1 s 13 0 340 95 hrn 100 PAGECOUNT=1
+a 1 s 13 0 300 95 hrn 100 PAGENO=1
+part 2179 vdiffMarker 950 700 h
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 a 0 0 6 20 hlb 100 LABEL=17
+part 2181 vdiffMarker 950 660 h
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 13 0 16 14 hlb 100 NODE=-
+a 0 a 0 0 6 20 hlb 100 LABEL=17
+part 2183 vdiffMarker 970 660 h
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 a 0 0 6 20 hlb 100 LABEL=18
+part 2185 vdiffMarker 950 620 h
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 13 0 16 14 hlb 100 NODE=-
+a 0 a 0 0 6 20 hlb 100 LABEL=18
+part 2187 vdiffMarker 970 620 h
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 a 0 0 6 20 hlb 100 LABEL=19
+part 2189 vdiffMarker 970 700 h
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 0 0 0 0 hln 100 PROBEVAR=
+a 0 s 13 0 16 14 hlb 100 NODE=-
+a 0 a 0 0 6 20 hlb 100 LABEL=19
+@conn
+w 37
+a 0 up 0:33 0 0 0 hln 100 V=
+s 190 160 180 160 36
+a 0 up 33 0 185 159 hct 100 V=
+w 39
+a 0 up 0:33 0 0 0 hln 100 V=
+s 300 190 320 190 38
+s 300 190 300 220 40
+s 300 160 300 190 42
+a 0 up 33 0 302 205 hlt 100 V=
+w 45
+a 0 up 0:33 0 0 0 hln 100 V=
+s 210 220 210 240 46
+s 210 240 200 240 48
+s 210 220 230 220 50
+a 0 up 33 0 245 219 hct 100 V=
+s 210 210 210 220 52
+s 230 220 260 220 139
+a 0 up 33 0 245 219 hct 100 V=
+w 55
+a 0 up 0:33 0 0 0 hln 100 V=
+s 160 240 170 240 54
+s 160 210 170 210 56
+s 160 210 160 230 64
+s 140 160 160 160 60
+s 140 160 140 230 62
+s 160 230 160 240 68
+s 140 230 160 230 66
+s 320 230 320 300 69
+s 320 300 140 300 71
+a 0 up 33 0 230 299 hct 100 V=
+s 140 300 140 230 73
+w 204
+a 0 up 0:33 0 0 0 hln 100 V=
+s 160 460 180 460 203
+s 180 460 200 460 206
+a 0 up 33 0 190 459 hct 100 V=
+w 202
+a 0 up 0:33 0 0 0 hln 100 V=
+s 160 420 180 420 201
+s 180 420 200 420 208
+a 0 up 33 0 190 419 hct 100 V=
+w 197
+a 0 up 0:33 0 0 0 hln 100 V=
+s 410 460 420 460 195
+s 420 460 430 460 210
+a 0 up 33 0 425 459 hct 100 V=
+w 250
+a 0 up 0:33 0 0 0 hln 100 V=
+s 680 460 690 460 251
+a 0 up 33 0 695 459 hct 100 V=
+s 690 460 700 460 266
+a 0 up 33 0 695 459 hct 100 V=
+w 35
+a 0 up 0:33 0 0 0 hln 100 V=
+s 850 280 850 270 34
+a 0 up 33 0 852 275 hlt 100 V=
+w 31
+a 0 up 0:33 0 0 0 hln 100 V=
+s 850 230 840 230 116
+s 870 230 850 230 32
+a 0 up 33 0 860 229 hct 100 V=
+w 25
+a 0 up 0:33 0 0 0 hln 100 V=
+s 850 190 870 190 28
+s 850 190 850 100 26
+a 0 up 33 0 852 145 hlt 100 V=
+s 850 100 890 100 24
+w 3
+a 0 up 0:33 0 0 0 hln 100 V=
+s 570 250 590 250 2
+s 570 250 570 270 4
+a 0 up 33 0 572 260 hlt 100 V=
+w 7
+a 0 up 0:33 0 0 0 hln 100 V=
+s 570 210 590 210 6
+s 570 210 570 120 8
+a 0 up 33 0 572 165 hlt 100 V=
+s 570 120 610 120 10
+w 807
+a 0 up 0:33 0 0 0 hln 100 V=
+s 960 450 970 450 808
+a 0 up 33 0 975 449 hct 100 V=
+s 970 450 980 450 819
+a 0 up 33 0 975 449 hct 100 V=
+w 19
+a 0 sr 0:3 0 836 230 hcn 100 LABEL=C_ref
+a 0 up 0:33 0 0 0 hln 100 V=
+s 970 210 950 210 18
+a 0 up 33 0 966 221 hct 100 V=
+a 0 sr 3 0 966 220 hcn 100 LABEL=C_ref
+s 930 100 970 100 22
+s 970 100 970 210 20
+a 0 up 33 0 972 155 hlt 100 V=
+s 960 410 970 410 812
+s 970 410 980 410 827
+s 970 210 970 410 825
+w 254
+a 0 up 0:33 0 0 0 hln 100 V=
+a 0 sr 0:3 0 697 240 hcn 100 LABEL=B_ref
+s 690 120 690 230 16
+a 0 sr 3 0 713 224 hcn 100 LABEL=B_ref
+a 0 up 33 0 692 175 hlt 100 V=
+s 650 120 690 120 14
+s 690 230 670 230 336
+s 680 420 690 420 255
+s 690 420 700 420 349
+s 690 230 690 420 319
+w 293
+a 0 up 0:33 0 0 0 hln 100 V=
+a 0 sr 0:3 0 428 204 hcn 100 LABEL=A_ref
+s 520 210 420 210 342
+a 0 sr 3 0 428 204 hcn 100 LABEL=A_ref
+s 790 230 810 230 91
+s 790 190 810 190 88
+s 790 190 790 230 90
+s 790 100 790 190 86
+s 230 160 230 100 93
+s 230 160 260 160 95
+s 220 160 230 160 97
+s 230 100 520 100 313
+a 0 up 33 0 375 99 hct 100 V=
+s 530 210 520 210 304
+a 0 up 33 0 428 205 hct 100 V=
+s 400 210 420 210 77
+s 420 210 420 420 178
+s 410 420 420 420 193
+s 420 420 430 420 226
+s 520 100 790 100 341
+s 520 100 520 210 103
+s 520 210 520 250 81
+s 520 250 530 250 79
+w 1656
+a 0 up 0:33 0 0 0 hln 100 V=
+s 620 610 620 600 1659
+s 570 600 570 610 1657
+s 620 600 580 600 1665
+s 580 600 570 600 2100
+s 580 550 580 600 1663
+s 260 550 450 550 1666
+a 0 up 33 0 355 549 hct 100 V=
+s 260 580 260 550 1670
+s 260 580 240 580 2076
+s 90 550 260 550 1672
+a 0 up 33 0 175 549 hct 100 V=
+s 90 680 90 550 1682
+s 310 580 260 580 1678
+s 310 620 310 580 1688
+s 240 610 240 580 1690
+s 450 600 450 550 1668
+s 450 600 490 600 2078
+s 420 600 450 600 1674
+s 490 600 490 610 1684
+s 420 610 420 600 1686
+s 450 550 580 550 1692
+w 1539
+a 0 up 0:33 0 0 0 hln 100 V=
+s 90 720 90 780 1538
+s 90 780 250 780 1540
+a 0 up 33 0 170 779 hct 100 V=
+s 250 780 250 740 1542
+s 250 780 260 780 1564
+s 620 720 620 780 1544
+s 570 730 570 780 1546
+s 570 780 490 780 2060
+s 620 780 570 780 1548
+s 490 720 490 780 1552
+s 490 780 420 780 1554
+s 420 740 420 780 1556
+s 420 780 310 780 1558
+s 310 730 310 780 1560
+s 260 780 310 780 1742
+w 1571
+a 0 up 0:33 0 0 0 hln 100 V=
+s 720 620 680 620 1570
+s 680 620 680 670 1572
+s 570 690 580 690 1590
+s 570 650 570 660 1580
+s 620 640 620 660 1582
+s 620 660 580 660 1584
+s 580 660 570 660 2136
+s 580 690 620 690 2138
+s 580 660 580 670 1593
+s 580 670 580 690 2140
+s 680 670 580 670 1591
+a 0 up 33 0 630 669 hct 100 V=
+w 1595
+a 0 up 0:33 0 0 0 hln 100 V=
+s 690 660 730 660 1594
+s 690 660 690 680 1596
+s 420 690 420 700 1602
+s 420 690 450 690 1617
+s 490 640 490 670 1604
+s 420 670 420 650 1608
+s 420 670 450 670 1614
+s 450 670 490 670 2150
+s 450 690 490 690 2152
+s 450 670 450 680 1620
+s 450 680 450 690 2154
+s 690 680 450 680 1618
+a 0 up 33 0 570 679 hct 100 V=
+w 1630
+a 0 up 0:33 0 0 0 hln 100 V=
+s 740 700 690 700 1629
+a 0 up 33 0 735 699 hct 100 V=
+s 690 840 690 700 1631
+a 0 up 33 0 692 771 hlt 100 V=
+s 190 680 260 680 1633
+s 260 680 260 670 2027
+s 260 700 260 680 1635
+s 260 700 250 700 2025
+s 310 700 260 700 1639
+s 260 670 310 670 2023
+s 240 670 260 670 1643
+s 240 670 240 650 1647
+s 310 650 310 670 1649
+s 190 680 190 840 1651
+s 190 840 690 840 1653
+a 0 up 33 0 440 839 hct 100 V=
+w 1567
+a 0 up 0:33 0 0 0 hln 100 V=
+s 810 780 830 780 1568
+a 0 up 33 0 845 779 hct 100 V=
+s 830 780 860 780 1729
+a 0 up 33 0 845 779 hct 100 V=
+s 830 780 830 830 1943
+w 1945
+a 0 up 0:33 0 0 0 hln 100 V=
+s 1110 700 1100 700 1625
+s 1110 620 1110 660 1990
+a 0 up 33 0 1112 680 hlt 100 V=
+s 1110 660 1110 700 2172
+s 1100 660 1110 660 1621
+w 1702
+a 0 sr 0:3 0 1085 658 hcn 100 LABEL=B
+a 0 up 0:33 0 0 0 hln 100 V=
+s 830 660 950 660 1707
+a 0 sr 3 0 919 654 hcn 100 LABEL=B
+s 790 660 830 660 1703
+a 0 up 33 0 810 659 hct 100 V=
+s 830 750 830 660 1705
+a 0 up 33 0 832 705 hlt 100 V=
+s 950 660 970 660 2182
+s 970 660 1060 660 2184
+w 1695
+a 0 sr 0 0 0 0 hln 100 LABEL=C
+a 0 up 0:33 0 0 0 hln 100 V=
+s 950 620 860 620 2186
+a 0 sr 3 0 919 612 hcn 100 LABEL=C
+s 860 750 860 620 1698
+s 860 620 780 620 2009
+s 1070 620 970 620 1947
+a 0 up 33 0 820 619 hct 100 V=
+s 970 620 950 620 2188
+w 1709
+a 0 sr 0:3 0 1085 698 hcn 100 LABEL=A
+a 0 up 0:33 0 0 0 hln 100 V=
+s 950 700 810 700 2180
+a 0 sr 3 0 919 694 hcn 100 LABEL=A
+s 810 700 800 700 1714
+s 810 700 810 750 1712
+s 1060 700 970 700 1710
+a 0 up 33 0 935 699 hct 100 V=
+s 970 700 950 700 2190
+@junction
+j 180 460
++ s 205
++ w 204
+j 850 270
++ p 115 2
++ w 35
+j 850 280
++ s 135
++ w 35
+j 850 230
++ p 115 1
++ w 31
+j 840 230
++ p 128 2
++ w 31
+j 850 190
++ p 129 2
++ w 25
+j 890 100
++ p 114 1
++ w 25
+j 570 300
++ p 109 2
++ s 131
+j 570 250
++ p 124 2
++ w 3
+j 570 270
++ p 109 1
++ w 3
+j 570 210
++ p 111 2
++ w 7
+j 610 120
++ p 108 1
++ w 7
+j 1020 500
++ s 828
++ p 814 -
+j 920 360
++ s 822
++ p 815 -
+j 740 370
++ s 1178
++ p 1179 +
+j 740 510
++ s 267
++ p 261 -
+j 640 510
++ s 1175
++ p 1161 +
+j 640 370
++ s 270
++ p 263 -
+j 470 510
++ s 148
++ p 146 -
+j 370 510
++ p 1151 +
++ s 1152
+j 370 370
++ p 145 -
++ s 149
+j 180 160
++ p 127 1
++ w 37
+j 300 160
++ p 126 2
++ w 39
+j 200 240
++ p 123 2
++ w 45
+j 170 240
++ p 123 1
++ w 55
+j 190 160
++ p 122 2
++ w 37
+j 160 160
++ p 122 1
++ w 55
+j 300 220
++ p 119 2
++ w 39
+j 260 220
++ p 119 1
++ w 45
+j 210 210
++ p 118 2
++ w 45
+j 170 210
++ p 118 1
++ w 55
+j 230 220
++ s 138
++ w 45
+j 300 190
++ w 39
++ w 39
+j 210 220
++ w 45
++ w 45
+j 160 230
++ w 55
++ w 55
+j 140 230
++ w 55
++ w 55
+j 360 140
++ s 137
++ p 120 +
+j 630 160
++ p 107 +
++ s 132
+j 910 140
++ p 113 +
++ s 134
+j 910 240
++ p 112 +
++ p 117 V+
+j 910 280
++ p 112 -
++ s 133
+j 910 180
++ p 113 -
++ p 117 V-
+j 870 230
++ p 117 +
++ w 31
+j 870 190
++ p 117 -
++ w 25
+j 630 260
++ p 106 +
++ p 110 V+
+j 630 300
++ p 106 -
++ s 130
+j 630 200
++ p 107 -
++ p 110 V-
+j 590 250
++ p 110 +
++ w 3
+j 590 210
++ p 110 -
++ w 7
+j 360 240
++ p 125 V+
++ p 121 +
+j 360 280
++ s 136
++ p 121 -
+j 360 180
++ p 125 V-
++ p 120 -
+j 320 190
++ p 125 -
++ w 39
+j 320 230
++ p 125 +
++ w 55
+j 930 100
++ p 114 2
++ w 19
+j 950 210
++ p 117 OUT
++ w 19
+j 970 410
++ w 19
++ w 19
+j 670 230
++ p 110 OUT
++ w 254
+j 650 120
++ p 108 2
++ w 254
+j 690 420
++ w 254
++ w 254
+j 690 230
++ w 254
++ w 254
+j 230 160
++ w 293
++ w 293
+j 420 210
++ w 293
++ w 293
+j 420 420
++ w 293
++ w 293
+j 810 230
++ p 128 1
++ w 293
+j 810 190
++ p 129 1
++ w 293
+j 790 190
++ w 293
++ w 293
+j 260 160
++ p 126 1
++ w 293
+j 220 160
++ p 127 2
++ w 293
+j 400 210
++ p 125 OUT
++ w 293
+j 530 210
++ p 111 1
++ w 293
+j 520 100
++ w 293
++ w 293
+j 520 210
++ w 293
++ w 293
+j 530 250
++ p 124 1
++ w 293
+j 1020 360
++ s 1177
++ p 1162 +
+j 920 500
++ s 1176
++ p 1163 +
+j 470 370
++ s 1160
++ p 1159 +
+j 1060 430
++ s 824
++ p 816 OUT
+j 980 410
++ p 816 -
++ w 19
+j 1020 460
++ p 816 V+
++ p 814 +
+j 1020 400
++ p 1162 -
++ p 816 V-
+j 920 400
++ p 817 V+
++ p 815 +
+j 880 430
++ s 823
++ p 817 OUT
+j 960 410
++ p 817 +
++ w 19
+j 920 460
++ p 1163 -
++ p 817 V-
+j 640 410
++ p 264 V+
++ p 263 +
+j 680 420
++ p 264 +
++ w 254
+j 600 440
++ s 571
++ p 264 OUT
+j 640 470
++ p 1161 -
++ p 264 V-
+j 740 470
++ p 262 V+
++ p 261 +
+j 700 420
++ p 262 -
++ w 254
+j 780 440
++ s 568
++ p 262 OUT
+j 740 410
++ p 1179 -
++ p 262 V-
+j 470 470
++ p 146 +
++ p 143 V+
+j 430 420
++ p 143 -
++ w 293
+j 510 440
++ s 567
++ p 143 OUT
+j 470 410
++ p 1159 -
++ p 143 V-
+j 370 410
++ p 145 +
++ p 144 V+
+j 410 420
++ p 144 +
++ w 293
+j 330 440
++ s 566
++ p 144 OUT
+j 370 470
++ p 1151 -
++ p 144 V-
+j 200 460
++ p 200 2
++ w 204
+j 160 460
++ p 199 -
++ w 204
+j 970 450
++ s 818
++ w 807
+j 980 450
++ p 816 +
++ w 807
+j 960 450
++ p 817 -
++ w 807
+j 690 460
++ s 265
++ w 250
+j 700 460
++ p 262 +
++ w 250
+j 680 460
++ p 264 -
++ w 250
+j 420 460
++ s 209
++ w 197
+j 410 460
++ p 144 -
++ w 197
+j 430 460
++ p 143 +
++ w 197
+j 180 420
++ s 207
++ w 202
+j 160 420
++ p 199 +
++ w 202
+j 200 420
++ p 200 1
++ w 202
+j 210 630
++ p 1918 g
++ s 1744
+j 220 720
++ p 1919 g
++ s 1739
+j 390 630
++ p 1920 g
++ s 1745
+j 390 720
++ p 1921 g
++ s 1738
+j 540 630
++ p 1922 g
++ s 1746
+j 540 710
++ p 1923 g
++ s 1740
+j 620 610
++ p 1716 2
++ w 1656
+j 570 610
++ p 1922 d
++ w 1656
+j 580 600
++ w 1656
++ w 1656
+j 260 550
++ w 1656
++ w 1656
+j 260 580
++ w 1656
++ w 1656
+j 450 600
++ w 1656
++ w 1656
+j 90 680
++ p 1734 +
++ w 1656
+j 310 620
++ p 1733 2
++ w 1656
+j 240 610
++ p 1918 d
++ w 1656
+j 490 610
++ p 1732 2
++ w 1656
+j 420 610
++ p 1920 d
++ w 1656
+j 450 550
++ w 1656
++ w 1656
+j 90 720
++ p 1734 -
++ w 1539
+j 250 740
++ p 1919 s
++ w 1539
+j 570 780
++ w 1539
++ w 1539
+j 490 780
++ w 1539
++ w 1539
+j 420 780
++ w 1539
++ w 1539
+j 260 780
++ s 1741
++ w 1539
+j 250 780
++ w 1539
++ w 1539
+j 620 720
++ p 1717 1
++ w 1539
+j 570 730
++ p 1923 s
++ w 1539
+j 490 720
++ p 1719 1
++ w 1539
+j 420 740
++ p 1921 s
++ w 1539
+j 310 730
++ p 1731 1
++ w 1539
+j 310 780
++ w 1539
++ w 1539
+j 720 620
++ p 1723 1
++ w 1571
+j 580 660
++ w 1571
++ w 1571
+j 580 690
++ w 1571
++ w 1571
+j 570 690
++ p 1923 d
++ w 1571
+j 620 690
++ p 1717 2
++ w 1571
+j 570 650
++ p 1922 s
++ w 1571
+j 620 640
++ p 1716 1
++ w 1571
+j 580 670
++ w 1571
++ w 1571
+j 730 660
++ p 1724 1
++ w 1595
+j 450 670
++ w 1595
++ w 1595
+j 450 690
++ w 1595
++ w 1595
+j 420 700
++ p 1921 d
++ w 1595
+j 490 690
++ p 1719 2
++ w 1595
+j 490 640
++ p 1732 1
++ w 1595
+j 420 650
++ p 1920 s
++ w 1595
+j 450 680
++ w 1595
++ w 1595
+j 740 700
++ p 1726 1
++ w 1630
+j 260 680
++ w 1630
++ w 1630
+j 260 700
++ w 1630
++ w 1630
+j 260 670
++ w 1630
++ w 1630
+j 250 700
++ p 1919 d
++ w 1630
+j 310 700
++ p 1731 2
++ w 1630
+j 240 650
++ p 1918 s
++ w 1630
+j 310 650
++ p 1733 1
++ w 1630
+j 810 780
++ p 1727 1
++ w 1567
+j 830 780
++ p 1728 1
++ w 1567
+j 860 780
++ p 1725 1
++ w 1567
+j 830 830
++ s 1931
++ w 1567
+j 1100 700
++ p 1720 2
++ w 1945
+j 1110 620
++ p 1721 2
++ w 1945
+j 1100 660
++ p 1722 2
++ w 1945
+j 1110 660
++ w 1945
++ w 1945
+j 860 750
++ p 1725 2
++ w 1695
+j 780 620
++ p 1723 2
++ w 1695
+j 1070 620
++ p 1721 1
++ w 1695
+j 860 620
++ w 1695
++ w 1695
+j 790 660
++ p 1724 2
++ w 1702
+j 830 750
++ p 1728 2
++ w 1702
+j 1060 660
++ p 1722 1
++ w 1702
+j 830 660
++ w 1702
++ w 1702
+j 800 700
++ p 1726 2
++ w 1709
+j 810 750
++ p 1727 2
++ w 1709
+j 1060 700
++ p 1720 1
++ w 1709
+j 810 700
++ w 1709
++ w 1709
+j 950 700
++ p 2179 pin1
++ w 1709
+j 950 660
++ p 2181 pin1
++ w 1702
+j 970 660
++ p 2183 pin1
++ w 1702
+j 950 620
++ p 2185 pin1
++ w 1695
+j 970 620
++ p 2187 pin1
++ w 1695
+j 970 700
++ p 2189 pin1
++ w 1709
+@attributes
+a 0 s 0:13 0 0 0 hln 100 PAGETITLE=
+a 0 s 0:13 0 0 0 hln 100 PAGENO=1
+a 0 s 0:13 0 0 0 hln 100 PAGESIZE=B
+a 0 s 0:13 0 0 0 hln 100 PAGECOUNT=1
+@graphics
