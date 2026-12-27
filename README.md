@@ -231,7 +231,7 @@ giving 118.8° (V_AB→V_BC), 120.1° (V_BC→V_CA) and 121.1° (V_CA→V_AB). T
 
 **Authors**
 
- **Sudipto Podder**
+ **Sudipto Podder**,
 **Amir Hamza Asif**
 
 **For the course EEE 208(s)**
