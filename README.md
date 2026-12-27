@@ -2,8 +2,6 @@
 
 > A PSpice design of a three-phase SPWM inverter that **creates its own three-phase reference signals** — no external function generator. A Wien bridge oscillator and two op-amp phase shifters supply the 50 Hz, 120°-spaced references that drive a six-MOSFET bridge from a single DC source.
 
-**Course:** EEE 208 (S) — Electronic Circuits II Laboratory, Department of EEE, BUET
-**Section / Group:** A1 / 01 (Level-2, Term-2)
 **Tool:** OrCAD PSpice 9.2
 
 <p align="center">
@@ -28,11 +26,8 @@
 6. [Simulation Results](#simulation-results)
 7. [Getting Started](#getting-started)
 8. [How the Results Were Measured](#how-the-results-were-measured)
-9. [Repository Structure](#repository-structure)
-10. [Limitations](#limitations)
-11. [Future Work](#future-work)
-12. [Team](#team)
-13. [References](#references)
+9. [Limitations](#limitations)
+10. [References](#references)
 
 ---
 
@@ -224,18 +219,6 @@ giving 118.8° (V_AB→V_BC), 120.1° (V_BC→V_CA) and 121.1° (V_CA→V_AB). T
 | THD | PSpice **Fourier analysis**: centre frequency **50 Hz**, **10 harmonics**, output variable `V(A,B)` (reported 2.696573 %) |
 | Power | Peak-current basis: 3 × Î² × R (see the note under [Key Results](#key-results)) |
 
-## Repository Structure
-
-> Adjust this to match the files actually committed to your repository.
-
-```
-.
-├── README.md
-├── schematic/              # PSpice / OrCAD Capture project and schematic files
-├── report/                 # Final project report (Word / PDF)
-├── presentation/           # Slides (PPTX / PDF)
-└── images/                 # Schematics and waveforms used in this README
-```
 
 ## Limitations
 
@@ -245,22 +228,13 @@ giving 118.8° (V_AB→V_BC), 120.1° (V_BC→V_CA) and 121.1° (V_CA→V_AB). T
 - **Low power** design (tens of milliwatts) — not suited to high-power use.
 - Transformer-based voltage step-up is not included (poorly supported in PSpice).
 
-## Future Work
 
-- Build a breadboard/hardware prototype and compare against these simulations.
-- Add closed-loop amplitude/frequency regulation to the oscillator to tighten phase accuracy and reduce drift.
-- Scale to higher power, including transformer-based step-up evaluated in a magnetics-capable tool.
-- Compare with a digital (microcontroller/FPGA) SPWM implementation.
+**Authors**
 
-## Team
+ **Sudipto Podder**
+**Amir Hamza Asif**
 
-| Name | Student ID |
-|---|---|
-| Sudipto Podder | 2306001 |
-| Amir Hamza Asif | 2306002 |
-
-**Course instructors:** Md. Ehsanul Karim (Lecturer), Md. Muktadir Hasan (Part-Time Lecturer)
-Bangladesh University of Engineering and Technology (BUET), Department of Electrical and Electronic Engineering.
+**For the course EEE 208(s)**
 
 ## References
 
@@ -270,6 +244,3 @@ Bangladesh University of Engineering and Technology (BUET), Department of Electr
 4. IRF140 power MOSFET and D1N3606 diode datasheets.
 5. OrCAD PSpice 9.2 documentation; EEE 208 (S) course notes and lab materials, BUET.
 
-## License
-
-Released for academic and educational reference. Add a `LICENSE` file to specify the terms you want to apply to reuse.
